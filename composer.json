@@ -1,0 +1,8 @@
+{
+  "name": "yourname/wp-saas-connector",
+  "autoload": {
+    "psr-4": {
+      "WPSC\\": "src/"
+    }
+  }
+}
